@@ -1,0 +1,90 @@
+# AGENTS.md
+
+This repository is a beginner-first TypeScript learning workspace.
+
+## Goal
+
+- Keep examples small, runnable, and easy to read.
+- Teach one TypeScript topic at a time.
+- Prefer clarity over cleverness.
+- Assume the reader is new to TypeScript and may also be new to JavaScript tooling.
+- Build understanding piece by piece through small projects.
+
+## Repository Structure
+
+- Put each learning topic in its own folder under `topics/`.
+- Put each example project in a subfolder inside that topic.
+- Keep each project self-contained so it can be read and run on its own.
+- Every project should contain `src/`, `doc/`, `package.json`, and `tsconfig.json`.
+- Use `src/` for TypeScript source files.
+- Use `doc/` for Markdown explanations.
+
+Example:
+
+```text
+topics/
+  01-getting-started/
+    01-hello-world/
+      package.json
+      tsconfig.json
+      src/
+      doc/
+```
+
+## Learning Order
+
+- Start with the basics before moving to advanced language features.
+- Prefer this sequence unless there is a strong reason to change it.
+- Variables and primitive types come first.
+- Functions come next.
+- Arrays and objects should follow.
+- Then introduce unions and literal types.
+- Then type aliases and interfaces.
+- Then narrowing and type guards.
+- Then generics.
+- Teach classes only after the core type system is comfortable.
+- Then modules and project structure.
+- Then async code and promises.
+
+## Content Rules
+
+- Each project should focus on one main idea or one closely related pair of ideas.
+- Keep examples practical but very small.
+- Prefer plain TypeScript and Node.js before introducing frameworks.
+- Prefer built-in platform features before adding external packages.
+- Do not introduce advanced patterns early just because they are considered idiomatic.
+- If JavaScript knowledge is required to understand an example, explain that part briefly.
+- Add comments only when they help a beginner understand something non-obvious.
+- Keep code ASCII unless there is a strong reason not to.
+
+## Documentation Rules
+
+- Every project should have at least one Markdown file in `doc/`.
+- Documentation should explain what the example teaches.
+- Documentation should explain how to run it.
+- Documentation should explain the important TypeScript syntax in the code.
+- Documentation should explain the expected output or behavior.
+- Documentation should mention common beginner mistakes when relevant.
+- Write in simple language.
+- Avoid assuming prior TypeScript knowledge.
+- When introducing new TypeScript keywords or syntax, explain them briefly.
+
+## Naming
+
+- Topic folders should use ordered prefixes such as `01-`, `02-`, `03-`.
+- Project folders should also use ordered prefixes such as `01-hello-world`.
+- Use descriptive names that make the learning path obvious.
+
+## Tooling Guidance
+
+- Keep tooling simple.
+- Prefer `tsc` and `node` before adding heavier tools.
+- Add linting, formatting, test runners, or bundlers only when they support the current lesson.
+- Use strict TypeScript settings once the project is ready for them, but do not let configuration complexity overshadow the lesson.
+
+## Change Guidance
+
+- Do not replace simple examples with more advanced or more compact TypeScript unless the lesson requires it.
+- If you add a new topic, place it at the correct point in the learning sequence.
+- If you change code, update the matching documentation in the same project.
+- Prefer edits that make the repository easier to learn from, not just more feature-rich.
