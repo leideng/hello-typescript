@@ -1,3 +1,9 @@
+---
+layout: default
+title: Hello TypeScript
+nav_order: 1
+---
+
 # Hello TypeScript
 
 This site is a beginner-first guide to small TypeScript projects.

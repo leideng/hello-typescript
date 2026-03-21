@@ -1,3 +1,9 @@
+---
+layout: default
+title: Variables and Primitive Types
+nav_order: 4
+---
+
 # Variables and Primitive Types
 
 This lesson shows how TypeScript checks simple values such as text, numbers, and booleans.

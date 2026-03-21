@@ -1,3 +1,9 @@
+---
+layout: default
+title: Learning Path
+nav_order: 2
+---
+
 # Learning Path
 
 This repository follows a simple order so each new TypeScript idea builds on the last one.

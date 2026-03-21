@@ -1,3 +1,9 @@
+---
+layout: default
+title: Hello World
+nav_order: 3
+---
+
 # Hello World
 
 This lesson introduces the smallest possible TypeScript program in this repository.

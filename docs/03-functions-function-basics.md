@@ -1,3 +1,9 @@
+---
+layout: default
+title: Function Basics
+nav_order: 5
+---
+
 # Function Basics
 
 This lesson introduces functions with typed parameters and typed return values.
