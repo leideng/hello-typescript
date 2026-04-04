@@ -11,6 +11,7 @@ It is also a good fit for learners who are still getting comfortable with JavaSc
 
 Start with Topic 01 and move forward in order.
 Each project teaches one main idea and keeps the code small.
+The full curriculum in `topics.yaml` is now implemented and ready to study from start to finish.
 
 For each project:
 
@@ -118,17 +119,37 @@ topics
 
 ## Learning Order
 
-This repository currently follows this order:
+This repository currently follows this topic order:
 
-1. Hello World
-2. Variables and Primitive Types
-3. Function Basics
+1. Getting Started
+2. Core Types
+3. Functions
+4. Objects, Aliases, and Interfaces
+5. Unions, Literals, and Narrowing
+6. Generics
+7. Creating Types from Types
+8. Classes
+9. Modules and Project Structure
+10. tsconfig and Compiler Workflow
+11. Utility Types and Everyday Patterns
+12. Declaration Files and Libraries
+13. JavaScript Interop with JSDoc
+14. Special and Reference Topics
 
-Future topics should continue from here with small beginner-friendly lessons.
+If you want the smallest path through the repository, start with these early projects:
+
+1. `topics/01-getting-started/01-hello-world`
+2. `topics/01-getting-started/02-build-and-run-with-tsc`
+3. `topics/01-getting-started/03-tsconfig-basics`
+4. `topics/02-core-types/01-variables-and-primitives`
+5. `topics/03-functions/01-function-basics`
+
+Then keep moving forward in topic order.
 
 ## Extra Notes
 
 - `topics.yaml` is the primary curriculum source for the full topic tree and later agent automation.
+- Every topic and project in `topics.yaml` is currently marked `ready`.
 - The root `README.md` is the human-friendly entry point, while `topics.yaml` is the machine-friendly source of truth.
 - Project source files live in each project root.
 - Project documentation lives in each project's root `README.md`.
