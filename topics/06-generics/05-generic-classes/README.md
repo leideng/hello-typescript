@@ -2,11 +2,13 @@
 
 ## What this project teaches
 
-- How a class can keep one type parameter across its members.
-- How a generic class works like a generic function with state.
-- Why this is useful for simple containers.
+- How a class can use a generic type parameter.
+- How that type stays connected across the class's members.
+- Why generic classes are useful for simple containers.
 
 ## Run the project
+
+From this project folder, run:
 
 ```bash
 npm run build
@@ -16,10 +18,37 @@ npm run start
 ## Important TypeScript syntax
 
 - `class StorageBox<T>`
+- `constructor(private value: T)`
+- `getValue(): T`
 
 ## Key code explanation
 
-The class keeps the same type `T` for the constructor value and the `getValue` method.
+Code:
+
+```ts
+class StorageBox<T> {
+  constructor(private value: T) {}
+
+  getValue(): T {
+    return this.value;
+  }
+}
+
+console.log(new StorageBox<string>("notes").getValue());
+console.log(new StorageBox<number>(12).getValue());
+```
+
+Key line 1: `class StorageBox<T> {`
+This class works with a type placeholder named `T`.
+
+Key line 2: `constructor(private value: T) {}`
+The class stores one value, and that value must match `T`.
+
+Key line 3: `getValue(): T`
+The method returns the same type the box was created with.
+
+Key line 4: `new StorageBox<string>("notes")`
+This creates a box that stores strings.
 
 ## Expected output
 
@@ -30,5 +59,6 @@ notes
 
 ## Common beginner mistakes
 
-- Expecting one instance to hold multiple unrelated types.
-- Forgetting to provide the generic type argument when it is helpful.
+- Mixing multiple unrelated types in one class instance.
+- Forgetting that the constructor value and return type are linked.
+- Thinking generic classes are only for advanced code. They can be simple containers too.

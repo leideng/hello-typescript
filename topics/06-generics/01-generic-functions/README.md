@@ -2,11 +2,13 @@
 
 ## What this project teaches
 
-- How one function can keep the type of different inputs.
-- What the `<T>` generic type parameter means.
-- Why generics are safer than `any` for reusable code.
+- How one function can work with different value types.
+- What a generic type parameter like `<T>` means.
+- Why generics keep type safety better than `any`.
 
 ## Run the project
+
+From this project folder, run:
 
 ```bash
 npm run build
@@ -16,11 +18,34 @@ npm run start
 ## Important TypeScript syntax
 
 - `function identity<T>(value: T): T`
-- `T` stands for "the same type that came in"
+- `<T>` is a placeholder for a type.
+- `: T` on the return type means the function returns the same type it received.
 
 ## Key code explanation
 
-`identity` returns the same value type it receives, so a string stays a string and a number stays a number.
+Code:
+
+```ts
+function identity<T>(value: T): T {
+  return value;
+}
+
+console.log(identity("book"));
+console.log(identity(3));
+```
+
+Key line 1: `function identity<T>(value: T): T {`
+This declares a generic function.
+`T` stands for "some type" that will be decided when the function is called.
+
+Key line 2: `return value;`
+The function gives back the same value, so the return type stays matched to the input type.
+
+Key line 3: `console.log(identity("book"));`
+Here `T` becomes `string`, so the function returns a string.
+
+Key line 4: `console.log(identity(3));`
+Here `T` becomes `number`, so the function returns a number.
 
 ## Expected output
 
@@ -31,5 +56,6 @@ book
 
 ## Common beginner mistakes
 
-- Using `any` when you want to preserve a type.
-- Forgetting that `T` can represent different types on different calls.
+- Using `any` instead of a generic when you want to preserve the input type.
+- Thinking `T` means only one fixed type forever. It can be different on each call.
+- Forgetting that the parameter type and return type are connected in this example.
