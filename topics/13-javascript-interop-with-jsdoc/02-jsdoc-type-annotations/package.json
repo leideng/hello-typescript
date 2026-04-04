@@ -1,0 +1,13 @@
+{
+  "name": "02-jsdoc-type-annotations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "check": "npx tsc -p . --noEmit",
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
