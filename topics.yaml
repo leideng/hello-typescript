@@ -1,0 +1,51 @@
+title: Hello TypeScript
+description: Beginner-first TypeScript learning workspace
+
+topics:
+  - order: 1
+    slug: 01-getting-started
+    title: Getting Started
+    path: topics/01-getting-started
+    status: ready
+    projects:
+      - order: 1
+        slug: 01-hello-world
+        title: Hello World
+        path: topics/01-getting-started/01-hello-world
+        readme: topics/01-getting-started/01-hello-world/README.md
+        entry: topics/01-getting-started/01-hello-world/index.ts
+        status: ready
+        main_idea: Write and run the smallest possible TypeScript program with one typed variable.
+        summary: Learn how to run a tiny TypeScript program, declare a typed variable, and print output.
+
+  - order: 2
+    slug: 02-core-types
+    title: Core Types
+    path: topics/02-core-types
+    status: ready
+    projects:
+      - order: 1
+        slug: 01-variables-and-primitives
+        title: Variables and Primitive Types
+        path: topics/02-core-types/01-variables-and-primitives
+        readme: topics/02-core-types/01-variables-and-primitives/README.md
+        entry: topics/02-core-types/01-variables-and-primitives/index.ts
+        status: ready
+        main_idea: Introduce simple typed variables with string, number, and boolean.
+        summary: Learn how string, number, and boolean work in simple typed variables.
+
+  - order: 3
+    slug: 03-functions
+    title: Functions
+    path: topics/03-functions
+    status: ready
+    projects:
+      - order: 1
+        slug: 01-function-basics
+        title: Function Basics
+        path: topics/03-functions/01-function-basics
+        readme: topics/03-functions/01-function-basics/README.md
+        entry: topics/03-functions/01-function-basics/index.ts
+        status: ready
+        main_idea: Show how functions use typed parameters and typed return values.
+        summary: Learn how to write functions with typed parameters and return values.

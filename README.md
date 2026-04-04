@@ -48,6 +48,7 @@ Future topics should continue from here with small beginner-friendly lessons.
 
 ## Extra Notes
 
+- `topics.yaml` is the canonical structured index for the topic tree.
 - Project source files live in each project root.
 - Project documentation lives in each project's root `README.md`.
 - Test data or sample input files should go in a `data/` folder when needed.
