@@ -1,0 +1,14 @@
+{
+  "name": "01-object-types",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "npx tsc -p .",
+    "start": "node dist/index.js",
+    "check": "npx tsc -p . --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
