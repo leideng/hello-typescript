@@ -15,9 +15,10 @@ This repository is a beginner-first TypeScript learning workspace.
 - Put each learning topic in its own folder under `topics/`.
 - Put each example project in a subfolder inside that topic.
 - Keep each project self-contained so it can be read and run on its own.
-- Every project should contain `src/`, `doc/`, `package.json`, and `tsconfig.json`.
-- Use `src/` for TypeScript source files.
-- Use `doc/` for Markdown explanations.
+- Put TypeScript source files directly in the project root folder.
+- Put documentation in a root-level `README.md`.
+- Keep test data or sample input files in a `data/` folder when needed.
+- Every project should contain `package.json`, `tsconfig.json`, source files in the root, and `README.md`.
 
 Example:
 
@@ -27,8 +28,9 @@ topics/
     01-hello-world/
       package.json
       tsconfig.json
-      src/
-      doc/
+      README.md
+      index.ts
+      data/
 ```
 
 ## Learning Order
@@ -59,7 +61,7 @@ topics/
 
 ## Documentation Rules
 
-- Every project should have at least one Markdown file in `doc/`.
+- Every project should have a root-level `README.md`.
 - Documentation should explain what the example teaches.
 - Documentation should explain how to run it.
 - Documentation should explain the important TypeScript syntax in the code.
