@@ -65,6 +65,8 @@ topics/
 - Documentation should explain what the example teaches.
 - Documentation should explain how to run it.
 - Documentation should explain the important TypeScript syntax in the code.
+- Documentation should include a line-by-line code explanation section.
+- The line-by-line explanation should walk through the code in order and explain each line in simple language for beginners.
 - Documentation should explain the expected output or behavior.
 - Documentation should mention common beginner mistakes when relevant.
 - Write in simple language.
