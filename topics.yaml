@@ -1,51 +1,1050 @@
+version: 1
+last_reviewed: 2026-04-04
 title: Hello TypeScript
 description: Beginner-first TypeScript learning workspace
+canonical: true
+adaptation_note: >
+  This topic tree is based on the official TypeScript documentation and handbook,
+  but it is reordered into a beginner-first sequence for this repository. It is
+  intended to be the canonical source for later agent automation.
+
+source:
+  name: Official TypeScript documentation
+  docs_home: https://www.typescriptlang.org/docs/
+  handbook_intro: https://www.typescriptlang.org/docs/handbook/intro
+  handbook_note: >
+    The handbook is comprehensive, but this repository teaches the material in
+    smaller beginner-friendly projects instead of mirroring the docs one page at a time.
 
 topics:
   - order: 1
     slug: 01-getting-started
     title: Getting Started
     path: topics/01-getting-started
-    status: ready
+    status: partial
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/intro
+    summary: Start with the smallest possible TypeScript workflow and build confidence fast.
     projects:
       - order: 1
         slug: 01-hello-world
         title: Hello World
         path: topics/01-getting-started/01-hello-world
+        status: ready
         readme: topics/01-getting-started/01-hello-world/README.md
         entry: topics/01-getting-started/01-hello-world/index.ts
-        status: ready
+        prerequisites: []
+        docs_url: https://www.typescriptlang.org/docs/handbook/intro
         main_idea: Write and run the smallest possible TypeScript program with one typed variable.
         summary: Learn how to run a tiny TypeScript program, declare a typed variable, and print output.
+      - order: 2
+        slug: 02-build-and-run-with-tsc
+        title: Build and Run with tsc
+        path: topics/01-getting-started/02-build-and-run-with-tsc
+        status: planned
+        readme: topics/01-getting-started/02-build-and-run-with-tsc/README.md
+        entry: topics/01-getting-started/02-build-and-run-with-tsc/index.ts
+        prerequisites:
+          - 01-getting-started/01-hello-world
+        docs_url: https://www.typescriptlang.org/docs/handbook/intro
+        main_idea: Show the edit, build, and run loop with tsc and node.
+        summary: Teach the beginner workflow before introducing more type-system features.
+      - order: 3
+        slug: 03-tsconfig-basics
+        title: tsconfig Basics
+        path: topics/01-getting-started/03-tsconfig-basics
+        status: planned
+        readme: topics/01-getting-started/03-tsconfig-basics/README.md
+        entry: topics/01-getting-started/03-tsconfig-basics/index.ts
+        prerequisites:
+          - 01-getting-started/02-build-and-run-with-tsc
+        docs_url: https://www.typescriptlang.org/tsconfig
+        main_idea: Explain that tsconfig controls how TypeScript checks and builds a project.
+        summary: Introduce the config file early without overwhelming the learner.
 
   - order: 2
     slug: 02-core-types
     title: Core Types
     path: topics/02-core-types
-    status: ready
+    status: partial
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+    summary: Cover the most common value types first so later lessons have a stable base.
     projects:
       - order: 1
         slug: 01-variables-and-primitives
         title: Variables and Primitive Types
         path: topics/02-core-types/01-variables-and-primitives
+        status: ready
         readme: topics/02-core-types/01-variables-and-primitives/README.md
         entry: topics/02-core-types/01-variables-and-primitives/index.ts
-        status: ready
+        prerequisites:
+          - 01-getting-started/01-hello-world
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
         main_idea: Introduce simple typed variables with string, number, and boolean.
         summary: Learn how string, number, and boolean work in simple typed variables.
+      - order: 2
+        slug: 02-arrays
+        title: Arrays
+        path: topics/02-core-types/02-arrays
+        status: planned
+        readme: topics/02-core-types/02-arrays/README.md
+        entry: topics/02-core-types/02-arrays/index.ts
+        prerequisites:
+          - 02-core-types/01-variables-and-primitives
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Show how to describe lists with number[] and string[].
+        summary: Teach array typing before introducing more complex object shapes.
+      - order: 3
+        slug: 03-basic-objects
+        title: Basic Objects
+        path: topics/02-core-types/03-basic-objects
+        status: planned
+        readme: topics/02-core-types/03-basic-objects/README.md
+        entry: topics/02-core-types/03-basic-objects/index.ts
+        prerequisites:
+          - 02-core-types/01-variables-and-primitives
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Introduce small object values before formal object-type modeling.
+        summary: Teach learners how related values can be grouped into one object.
+      - order: 4
+        slug: 04-type-annotations-and-inference
+        title: Type Annotations and Inference
+        path: topics/02-core-types/04-type-annotations-and-inference
+        status: planned
+        readme: topics/02-core-types/04-type-annotations-and-inference/README.md
+        entry: topics/02-core-types/04-type-annotations-and-inference/index.ts
+        prerequisites:
+          - 02-core-types/01-variables-and-primitives
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Explain when TypeScript can infer a type and when an annotation helps.
+        summary: Build intuition for writing simpler code with fewer unnecessary annotations.
+      - order: 5
+        slug: 05-null-and-undefined
+        title: null and undefined
+        path: topics/02-core-types/05-null-and-undefined
+        status: planned
+        readme: topics/02-core-types/05-null-and-undefined/README.md
+        entry: topics/02-core-types/05-null-and-undefined/index.ts
+        prerequisites:
+          - 02-core-types/04-type-annotations-and-inference
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Explain missing values and why strictNullChecks matters.
+        summary: Prepare learners for safer object access and later narrowing lessons.
+      - order: 6
+        slug: 06-any-unknown-and-never
+        title: any, unknown, and never
+        path: topics/02-core-types/06-any-unknown-and-never
+        status: planned
+        readme: topics/02-core-types/06-any-unknown-and-never/README.md
+        entry: topics/02-core-types/06-any-unknown-and-never/index.ts
+        prerequisites:
+          - 02-core-types/05-null-and-undefined
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/functions.html
+        main_idea: Contrast unsafe flexibility, safe unknown input, and impossible cases.
+        summary: Give learners vocabulary for common type-system edge cases without going too abstract.
 
   - order: 3
     slug: 03-functions
     title: Functions
     path: topics/03-functions
-    status: ready
+    status: partial
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+      - https://www.typescriptlang.org/docs/handbook/2/functions.html
+    summary: Teach typed inputs and outputs before moving into more advanced modeling.
     projects:
       - order: 1
         slug: 01-function-basics
         title: Function Basics
         path: topics/03-functions/01-function-basics
+        status: ready
         readme: topics/03-functions/01-function-basics/README.md
         entry: topics/03-functions/01-function-basics/index.ts
-        status: ready
+        prerequisites:
+          - 02-core-types/01-variables-and-primitives
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
         main_idea: Show how functions use typed parameters and typed return values.
         summary: Learn how to write functions with typed parameters and return values.
+      - order: 2
+        slug: 02-function-type-expressions
+        title: Function Type Expressions
+        path: topics/03-functions/02-function-type-expressions
+        status: planned
+        readme: topics/03-functions/02-function-type-expressions/README.md
+        entry: topics/03-functions/02-function-type-expressions/index.ts
+        prerequisites:
+          - 03-functions/01-function-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/functions.html
+        main_idea: Distinguish a function value from the type that describes it.
+        summary: Introduce callback-style typing in a small readable example.
+      - order: 3
+        slug: 03-optional-default-and-rest-parameters
+        title: Optional, Default, and Rest Parameters
+        path: topics/03-functions/03-optional-default-and-rest-parameters
+        status: planned
+        readme: topics/03-functions/03-optional-default-and-rest-parameters/README.md
+        entry: topics/03-functions/03-optional-default-and-rest-parameters/index.ts
+        prerequisites:
+          - 03-functions/01-function-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/functions.html
+        main_idea: Show how real functions can accept different numbers of arguments.
+        summary: Build comfort with common JavaScript function patterns in TypeScript.
+      - order: 4
+        slug: 04-overloads
+        title: Function Overloads
+        path: topics/03-functions/04-overloads
+        status: planned
+        readme: topics/03-functions/04-overloads/README.md
+        entry: topics/03-functions/04-overloads/index.ts
+        prerequisites:
+          - 03-functions/03-optional-default-and-rest-parameters
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/functions.html
+        main_idea: Teach how one runtime function can have multiple call shapes.
+        summary: Introduce overloads after simpler parameter patterns are already clear.
+      - order: 5
+        slug: 05-this-and-parameter-destructuring
+        title: this and Parameter Destructuring
+        path: topics/03-functions/05-this-and-parameter-destructuring
+        status: planned
+        readme: topics/03-functions/05-this-and-parameter-destructuring/README.md
+        entry: topics/03-functions/05-this-and-parameter-destructuring/index.ts
+        prerequisites:
+          - 03-functions/02-function-type-expressions
+          - 04-objects-aliases-and-interfaces/01-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/functions.html
+        main_idea: Show two function features that appear often in real codebases.
+        summary: Cover them after object typing is familiar so examples stay understandable.
+
+  - order: 4
+    slug: 04-objects-aliases-and-interfaces
+    title: Objects, Aliases, and Interfaces
+    path: topics/04-objects-aliases-and-interfaces
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/objects.html
+      - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+    summary: Move from simple object values to reusable named type shapes.
+    projects:
+      - order: 1
+        slug: 01-object-types
+        title: Object Types
+        path: topics/04-objects-aliases-and-interfaces/01-object-types
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/01-object-types/README.md
+        entry: topics/04-objects-aliases-and-interfaces/01-object-types/index.ts
+        prerequisites:
+          - 02-core-types/03-basic-objects
+          - 03-functions/01-function-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/objects.html
+        main_idea: Show how to describe objects with specific properties.
+        summary: Introduce the foundation for later aliases, interfaces, and generics.
+      - order: 2
+        slug: 02-optional-and-readonly-properties
+        title: Optional and Readonly Properties
+        path: topics/04-objects-aliases-and-interfaces/02-optional-and-readonly-properties
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/02-optional-and-readonly-properties/README.md
+        entry: topics/04-objects-aliases-and-interfaces/02-optional-and-readonly-properties/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/01-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/objects.html
+        main_idea: Show how object properties can be optional or protected from reassignment.
+        summary: Teach two very common object modifiers with small practical examples.
+      - order: 3
+        slug: 03-excess-property-checks
+        title: Excess Property Checks
+        path: topics/04-objects-aliases-and-interfaces/03-excess-property-checks
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/03-excess-property-checks/README.md
+        entry: topics/04-objects-aliases-and-interfaces/03-excess-property-checks/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/01-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/objects.html
+        main_idea: Explain why fresh object literals get extra checking.
+        summary: Prevent a very common beginner confusion around misspelled property names.
+      - order: 4
+        slug: 04-type-aliases
+        title: Type Aliases
+        path: topics/04-objects-aliases-and-interfaces/04-type-aliases
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/04-type-aliases/README.md
+        entry: topics/04-objects-aliases-and-interfaces/04-type-aliases/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/01-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Give a reusable name to a type learners already understand.
+        summary: Introduce named types before comparing them with interfaces.
+      - order: 5
+        slug: 05-interfaces
+        title: Interfaces
+        path: topics/04-objects-aliases-and-interfaces/05-interfaces
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/05-interfaces/README.md
+        entry: topics/04-objects-aliases-and-interfaces/05-interfaces/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/04-type-aliases
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Introduce interfaces as another way to name object shapes.
+        summary: Compare interfaces with type aliases using simple object examples.
+      - order: 6
+        slug: 06-extending-types-and-intersections
+        title: Extending Types and Intersections
+        path: topics/04-objects-aliases-and-interfaces/06-extending-types-and-intersections
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/06-extending-types-and-intersections/README.md
+        entry: topics/04-objects-aliases-and-interfaces/06-extending-types-and-intersections/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/05-interfaces
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/objects.html
+        main_idea: Build bigger object types from smaller ones.
+        summary: Show extension and intersections as two common composition tools.
+      - order: 7
+        slug: 07-index-signatures-and-generic-object-types
+        title: Index Signatures and Generic Object Types
+        path: topics/04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types
+        status: planned
+        readme: topics/04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types/README.md
+        entry: topics/04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/06-extending-types-and-intersections
+          - 06-generics/01-generic-functions
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/objects.html
+        main_idea: Show how to type object maps and container-like shapes.
+        summary: Connect everyday object typing to more reusable generic patterns.
+
+  - order: 5
+    slug: 05-unions-literals-and-narrowing
+    title: Unions, Literals, and Narrowing
+    path: topics/05-unions-literals-and-narrowing
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+      - https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
+    summary: Teach how to model multiple possible shapes and safely work with them.
+    projects:
+      - order: 1
+        slug: 01-union-types
+        title: Union Types
+        path: topics/05-unions-literals-and-narrowing/01-union-types
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/01-union-types/README.md
+        entry: topics/05-unions-literals-and-narrowing/01-union-types/index.ts
+        prerequisites:
+          - 02-core-types/01-variables-and-primitives
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Show that a value can be one of several allowed types.
+        summary: Introduce unions before asking learners to narrow them.
+      - order: 2
+        slug: 02-literal-types
+        title: Literal Types
+        path: topics/05-unions-literals-and-narrowing/02-literal-types
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/02-literal-types/README.md
+        entry: topics/05-unions-literals-and-narrowing/02-literal-types/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/01-union-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
+        main_idea: Restrict values to a small known set like left, right, or center.
+        summary: Prepare learners for discriminated unions and safer APIs.
+      - order: 3
+        slug: 03-narrowing-with-typeof-and-equality
+        title: Narrowing with typeof and Equality
+        path: topics/05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality/README.md
+        entry: topics/05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/01-union-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
+        main_idea: Use normal JavaScript checks to get more specific types.
+        summary: Show that TypeScript learns from runtime checks already familiar to JavaScript users.
+      - order: 4
+        slug: 04-narrowing-with-in-and-instanceof
+        title: Narrowing with in and instanceof
+        path: topics/05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof/README.md
+        entry: topics/05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
+        main_idea: Narrow object-like values using property and class checks.
+        summary: Extend narrowing beyond primitive values into structured values.
+      - order: 5
+        slug: 05-truthiness-and-control-flow-analysis
+        title: Truthiness and Control Flow Analysis
+        path: topics/05-unions-literals-and-narrowing/05-truthiness-and-control-flow-analysis
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/05-truthiness-and-control-flow-analysis/README.md
+        entry: topics/05-unions-literals-and-narrowing/05-truthiness-and-control-flow-analysis/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
+        main_idea: Explain that TypeScript tracks what must be true in each branch.
+        summary: Make control-flow-based narrowing visible with simple conditional examples.
+      - order: 6
+        slug: 06-user-defined-type-guards
+        title: User-Defined Type Guards
+        path: topics/05-unions-literals-and-narrowing/06-user-defined-type-guards
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/06-user-defined-type-guards/README.md
+        entry: topics/05-unions-literals-and-narrowing/06-user-defined-type-guards/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
+        main_idea: Wrap repeated narrowing logic into a reusable function.
+        summary: Introduce a practical pattern that scales beyond one if statement.
+      - order: 7
+        slug: 07-discriminated-unions-and-exhaustiveness
+        title: Discriminated Unions and Exhaustiveness
+        path: topics/05-unions-literals-and-narrowing/07-discriminated-unions-and-exhaustiveness
+        status: planned
+        readme: topics/05-unions-literals-and-narrowing/07-discriminated-unions-and-exhaustiveness/README.md
+        entry: topics/05-unions-literals-and-narrowing/07-discriminated-unions-and-exhaustiveness/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/02-literal-types
+          - 05-unions-literals-and-narrowing/06-user-defined-type-guards
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
+        main_idea: Model related variants with a shared tag and check every case.
+        summary: Give learners one of TypeScript's most useful real-world patterns.
+
+  - order: 6
+    slug: 06-generics
+    title: Generics
+    path: topics/06-generics
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/generics
+    summary: Show how to write reusable code without giving up type safety.
+    projects:
+      - order: 1
+        slug: 01-generic-functions
+        title: Generic Functions
+        path: topics/06-generics/01-generic-functions
+        status: planned
+        readme: topics/06-generics/01-generic-functions/README.md
+        entry: topics/06-generics/01-generic-functions/index.ts
+        prerequisites:
+          - 03-functions/02-function-type-expressions
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/generics
+        main_idea: Show how one function can preserve the type of different inputs.
+        summary: Start generics with the classic identity-style example and then make it practical.
+      - order: 2
+        slug: 02-generic-types-and-interfaces
+        title: Generic Types and Interfaces
+        path: topics/06-generics/02-generic-types-and-interfaces
+        status: planned
+        readme: topics/06-generics/02-generic-types-and-interfaces/README.md
+        entry: topics/06-generics/02-generic-types-and-interfaces/index.ts
+        prerequisites:
+          - 06-generics/01-generic-functions
+          - 04-objects-aliases-and-interfaces/05-interfaces
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/generics
+        main_idea: Move from a generic function to named generic type shapes.
+        summary: Show how generics are not only for functions but also for reusable containers.
+      - order: 3
+        slug: 03-generic-constraints
+        title: Generic Constraints
+        path: topics/06-generics/03-generic-constraints
+        status: planned
+        readme: topics/06-generics/03-generic-constraints/README.md
+        entry: topics/06-generics/03-generic-constraints/index.ts
+        prerequisites:
+          - 06-generics/02-generic-types-and-interfaces
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/generics
+        main_idea: Restrict a generic so code can safely rely on certain properties.
+        summary: Teach how generics become more useful when paired with meaningful constraints.
+      - order: 4
+        slug: 04-keyof-with-generics
+        title: keyof with Generics
+        path: topics/06-generics/04-keyof-with-generics
+        status: planned
+        readme: topics/06-generics/04-keyof-with-generics/README.md
+        entry: topics/06-generics/04-keyof-with-generics/index.ts
+        prerequisites:
+          - 06-generics/03-generic-constraints
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/generics
+        main_idea: Connect generic parameters to valid property names on an object.
+        summary: Introduce a highly practical generic pattern used in real APIs.
+      - order: 5
+        slug: 05-generic-classes
+        title: Generic Classes
+        path: topics/06-generics/05-generic-classes
+        status: planned
+        readme: topics/06-generics/05-generic-classes/README.md
+        entry: topics/06-generics/05-generic-classes/index.ts
+        prerequisites:
+          - 06-generics/02-generic-types-and-interfaces
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/generics
+        main_idea: Show how a class can keep one type parameter across its instance members.
+        summary: Delay this until after generic functions so the syntax feels familiar.
+      - order: 6
+        slug: 06-generic-parameter-defaults
+        title: Generic Parameter Defaults
+        path: topics/06-generics/06-generic-parameter-defaults
+        status: planned
+        readme: topics/06-generics/06-generic-parameter-defaults/README.md
+        entry: topics/06-generics/06-generic-parameter-defaults/index.ts
+        prerequisites:
+          - 06-generics/05-generic-classes
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/generics
+        main_idea: Make some generic parameters optional by giving them defaults.
+        summary: Teach a useful refinement only after basic generic syntax is comfortable.
+
+  - order: 7
+    slug: 07-creating-types-from-types
+    title: Creating Types from Types
+    path: topics/07-creating-types-from-types
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
+      - https://www.typescriptlang.org/docs/handbook/2/typeof-types
+      - https://www.typescriptlang.org/docs/handbook/2/indexed-access-types.html
+      - https://www.typescriptlang.org/docs/handbook/2/mapped-types.html
+      - https://www.typescriptlang.org/docs/handbook/2/conditional-types
+      - https://www.typescriptlang.org/docs/handbook/2/template-literal-types
+    summary: Introduce the type-level tools that transform existing types into new ones.
+    projects:
+      - order: 1
+        slug: 01-keyof
+        title: keyof
+        path: topics/07-creating-types-from-types/01-keyof
+        status: planned
+        readme: topics/07-creating-types-from-types/01-keyof/README.md
+        entry: topics/07-creating-types-from-types/01-keyof/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/01-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
+        main_idea: Turn an object type into a union of its property names.
+        summary: Begin this section with the simplest and most reusable type operator.
+      - order: 2
+        slug: 02-typeof-in-type-positions
+        title: typeof in Type Positions
+        path: topics/07-creating-types-from-types/02-typeof-in-type-positions
+        status: planned
+        readme: topics/07-creating-types-from-types/02-typeof-in-type-positions/README.md
+        entry: topics/07-creating-types-from-types/02-typeof-in-type-positions/index.ts
+        prerequisites:
+          - 07-creating-types-from-types/01-keyof
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/typeof-types
+        main_idea: Reuse the type of a real value instead of rewriting it by hand.
+        summary: Show how value-level code and type-level code connect.
+      - order: 3
+        slug: 03-indexed-access-types
+        title: Indexed Access Types
+        path: topics/07-creating-types-from-types/03-indexed-access-types
+        status: planned
+        readme: topics/07-creating-types-from-types/03-indexed-access-types/README.md
+        entry: topics/07-creating-types-from-types/03-indexed-access-types/index.ts
+        prerequisites:
+          - 07-creating-types-from-types/01-keyof
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/indexed-access-types.html
+        main_idea: Look up a property type from another type.
+        summary: Help learners read and reuse property types without duplication.
+      - order: 4
+        slug: 04-mapped-types
+        title: Mapped Types
+        path: topics/07-creating-types-from-types/04-mapped-types
+        status: planned
+        readme: topics/07-creating-types-from-types/04-mapped-types/README.md
+        entry: topics/07-creating-types-from-types/04-mapped-types/index.ts
+        prerequisites:
+          - 07-creating-types-from-types/01-keyof
+          - 07-creating-types-from-types/03-indexed-access-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/mapped-types.html
+        main_idea: Transform every property in an existing type with one reusable pattern.
+        summary: Introduce mapped types only after keyof and indexed access already make sense.
+      - order: 5
+        slug: 05-conditional-types
+        title: Conditional Types
+        path: topics/07-creating-types-from-types/05-conditional-types
+        status: planned
+        readme: topics/07-creating-types-from-types/05-conditional-types/README.md
+        entry: topics/07-creating-types-from-types/05-conditional-types/index.ts
+        prerequisites:
+          - 06-generics/03-generic-constraints
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/conditional-types
+        main_idea: Use a type-level if statement to choose one type or another.
+        summary: Move into more advanced type logic after generics are already familiar.
+      - order: 6
+        slug: 06-infer-in-conditional-types
+        title: infer in Conditional Types
+        path: topics/07-creating-types-from-types/06-infer-in-conditional-types
+        status: planned
+        readme: topics/07-creating-types-from-types/06-infer-in-conditional-types/README.md
+        entry: topics/07-creating-types-from-types/06-infer-in-conditional-types/index.ts
+        prerequisites:
+          - 07-creating-types-from-types/05-conditional-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/conditional-types
+        main_idea: Extract useful pieces from a type instead of spelling them out manually.
+        summary: Teach infer as a practical follow-up to conditional types, not as a separate mystery feature.
+      - order: 7
+        slug: 07-template-literal-types
+        title: Template Literal Types
+        path: topics/07-creating-types-from-types/07-template-literal-types
+        status: planned
+        readme: topics/07-creating-types-from-types/07-template-literal-types/README.md
+        entry: topics/07-creating-types-from-types/07-template-literal-types/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/02-literal-types
+          - 07-creating-types-from-types/05-conditional-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/template-literal-types
+        main_idea: Build new string literal types from existing string pieces.
+        summary: End the section with a feature that feels advanced but has clear payoffs in APIs.
+
+  - order: 8
+    slug: 08-classes
+    title: Classes
+    path: topics/08-classes
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/classes
+      - https://www.typescriptlang.org/docs/handbook/mixins.html
+    summary: Teach classes after the core type system is already comfortable.
+    projects:
+      - order: 1
+        slug: 01-class-fields-and-methods
+        title: Class Fields and Methods
+        path: topics/08-classes/01-class-fields-and-methods
+        status: planned
+        readme: topics/08-classes/01-class-fields-and-methods/README.md
+        entry: topics/08-classes/01-class-fields-and-methods/index.ts
+        prerequisites:
+          - 03-functions/01-function-basics
+          - 04-objects-aliases-and-interfaces/01-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/classes
+        main_idea: Start with the simplest useful class shape.
+        summary: Introduce fields and methods before access modifiers and inheritance.
+      - order: 2
+        slug: 02-constructors-and-parameter-properties
+        title: Constructors and Parameter Properties
+        path: topics/08-classes/02-constructors-and-parameter-properties
+        status: planned
+        readme: topics/08-classes/02-constructors-and-parameter-properties/README.md
+        entry: topics/08-classes/02-constructors-and-parameter-properties/index.ts
+        prerequisites:
+          - 08-classes/01-class-fields-and-methods
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/classes
+        main_idea: Show how construction works and how parameter properties reduce repetition.
+        summary: Keep it practical and avoid deep inheritance until class basics are solid.
+      - order: 3
+        slug: 03-public-private-protected-and-readonly
+        title: Public, Private, Protected, and Readonly
+        path: topics/08-classes/03-public-private-protected-and-readonly
+        status: planned
+        readme: topics/08-classes/03-public-private-protected-and-readonly/README.md
+        entry: topics/08-classes/03-public-private-protected-and-readonly/index.ts
+        prerequisites:
+          - 08-classes/02-constructors-and-parameter-properties
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/classes
+        main_idea: Explain how classes can control access to their members.
+        summary: Teach visibility rules with simple examples instead of large inheritance trees.
+      - order: 4
+        slug: 04-getters-setters-static-and-this
+        title: Getters, Setters, static, and this
+        path: topics/08-classes/04-getters-setters-static-and-this
+        status: planned
+        readme: topics/08-classes/04-getters-setters-static-and-this/README.md
+        entry: topics/08-classes/04-getters-setters-static-and-this/index.ts
+        prerequisites:
+          - 08-classes/03-public-private-protected-and-readonly
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/classes
+        main_idea: Cover common class features that appear often in everyday code.
+        summary: Group related member features after learners understand ordinary fields and methods.
+      - order: 5
+        slug: 05-extends-implements-and-abstract-classes
+        title: extends, implements, and abstract Classes
+        path: topics/08-classes/05-extends-implements-and-abstract-classes
+        status: planned
+        readme: topics/08-classes/05-extends-implements-and-abstract-classes/README.md
+        entry: topics/08-classes/05-extends-implements-and-abstract-classes/index.ts
+        prerequisites:
+          - 08-classes/03-public-private-protected-and-readonly
+          - 04-objects-aliases-and-interfaces/05-interfaces
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/classes
+        main_idea: Show the main ways classes relate to other classes and interfaces.
+        summary: Delay inheritance until the learner has enough type-system background to compare the options.
+      - order: 6
+        slug: 06-mixins
+        title: Mixins
+        path: topics/08-classes/06-mixins
+        status: planned
+        readme: topics/08-classes/06-mixins/README.md
+        entry: topics/08-classes/06-mixins/index.ts
+        prerequisites:
+          - 08-classes/05-extends-implements-and-abstract-classes
+          - 06-generics/05-generic-classes
+        docs_url: https://www.typescriptlang.org/docs/handbook/mixins.html
+        main_idea: Show a reusable composition pattern for advanced class use cases.
+        summary: Mark mixins as advanced and teach them only after both classes and generics are comfortable.
+
+  - order: 9
+    slug: 09-modules-and-project-structure
+    title: Modules and Project Structure
+    path: topics/09-modules-and-project-structure
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/2/modules.html
+      - https://www.typescriptlang.org/docs/handbook/modules/reference
+    summary: Teach how code is split across files and how module settings affect TypeScript projects.
+    projects:
+      - order: 1
+        slug: 01-import-and-export-basics
+        title: Import and Export Basics
+        path: topics/09-modules-and-project-structure/01-import-and-export-basics
+        status: planned
+        readme: topics/09-modules-and-project-structure/01-import-and-export-basics/README.md
+        entry: topics/09-modules-and-project-structure/01-import-and-export-basics/index.ts
+        prerequisites:
+          - 03-functions/01-function-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/2/modules.html
+        main_idea: Split code into multiple files with import and export.
+        summary: Start with standard ES module syntax before discussing module systems in more depth.
+      - order: 2
+        slug: 02-type-only-imports-and-exports
+        title: Type-Only Imports and Exports
+        path: topics/09-modules-and-project-structure/02-type-only-imports-and-exports
+        status: planned
+        readme: topics/09-modules-and-project-structure/02-type-only-imports-and-exports/README.md
+        entry: topics/09-modules-and-project-structure/02-type-only-imports-and-exports/index.ts
+        prerequisites:
+          - 09-modules-and-project-structure/01-import-and-export-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/modules/reference
+        main_idea: Separate type imports from runtime imports.
+        summary: Teach a practical module feature that becomes useful once both values and types are exported.
+      - order: 3
+        slug: 03-commonjs-and-esm
+        title: CommonJS and ESM
+        path: topics/09-modules-and-project-structure/03-commonjs-and-esm
+        status: planned
+        readme: topics/09-modules-and-project-structure/03-commonjs-and-esm/README.md
+        entry: topics/09-modules-and-project-structure/03-commonjs-and-esm/index.ts
+        prerequisites:
+          - 09-modules-and-project-structure/01-import-and-export-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/modules/reference
+        main_idea: Explain the two module systems beginners are most likely to see in Node.js code.
+        summary: Make the runtime story clear before introducing more configuration detail.
+      - order: 4
+        slug: 04-module-resolution-basics
+        title: Module Resolution Basics
+        path: topics/09-modules-and-project-structure/04-module-resolution-basics
+        status: planned
+        readme: topics/09-modules-and-project-structure/04-module-resolution-basics/README.md
+        entry: topics/09-modules-and-project-structure/04-module-resolution-basics/index.ts
+        prerequisites:
+          - 09-modules-and-project-structure/03-commonjs-and-esm
+        docs_url: https://www.typescriptlang.org/docs/handbook/modules/reference
+        main_idea: Show how TypeScript decides what file an import refers to.
+        summary: Introduce resolution after learners already know what a module import looks like.
+      - order: 5
+        slug: 05-package-json-and-module-settings
+        title: package.json and Module Settings
+        path: topics/09-modules-and-project-structure/05-package-json-and-module-settings
+        status: planned
+        readme: topics/09-modules-and-project-structure/05-package-json-and-module-settings/README.md
+        entry: topics/09-modules-and-project-structure/05-package-json-and-module-settings/index.ts
+        prerequisites:
+          - 09-modules-and-project-structure/03-commonjs-and-esm
+          - 10-tsconfig-and-compiler/04-module-target-and-lib
+        docs_url: https://www.typescriptlang.org/docs/handbook/modules/reference
+        main_idea: Connect package.json and tsconfig choices to real module behavior.
+        summary: Give future automation a place for modern Node.js module setup guidance.
+
+  - order: 10
+    slug: 10-tsconfig-and-compiler
+    title: tsconfig and Compiler Workflow
+    path: topics/10-tsconfig-and-compiler
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/tsconfig
+    summary: Organize the main compiler settings beginners should understand.
+    projects:
+      - order: 1
+        slug: 01-build-check-and-watch
+        title: Build, Check, and Watch
+        path: topics/10-tsconfig-and-compiler/01-build-check-and-watch
+        status: planned
+        readme: topics/10-tsconfig-and-compiler/01-build-check-and-watch/README.md
+        entry: topics/10-tsconfig-and-compiler/01-build-check-and-watch/index.ts
+        prerequisites:
+          - 01-getting-started/02-build-and-run-with-tsc
+        docs_url: https://www.typescriptlang.org/tsconfig
+        main_idea: Show the difference between building output and checking types.
+        summary: Clarify the compiler workflow before diving into individual options.
+      - order: 2
+        slug: 02-strict-mode-and-noimplicitany
+        title: strict Mode and noImplicitAny
+        path: topics/10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany
+        status: planned
+        readme: topics/10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany/README.md
+        entry: topics/10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany/index.ts
+        prerequisites:
+          - 02-core-types/06-any-unknown-and-never
+        docs_url: https://www.typescriptlang.org/tsconfig
+        main_idea: Explain why strict checking helps beginners catch mistakes earlier.
+        summary: Teach the repo's preferred stricter setup with small examples, not config theory.
+      - order: 3
+        slug: 03-rootdir-outdir-include-and-exclude
+        title: rootDir, outDir, include, and exclude
+        path: topics/10-tsconfig-and-compiler/03-rootdir-outdir-include-and-exclude
+        status: planned
+        readme: topics/10-tsconfig-and-compiler/03-rootdir-outdir-include-and-exclude/README.md
+        entry: topics/10-tsconfig-and-compiler/03-rootdir-outdir-include-and-exclude/index.ts
+        prerequisites:
+          - 01-getting-started/03-tsconfig-basics
+        docs_url: https://www.typescriptlang.org/tsconfig
+        main_idea: Show how project files are selected and where build output goes.
+        summary: Keep file-structure config explicit because it affects later automation.
+      - order: 4
+        slug: 04-module-target-and-lib
+        title: module, target, and lib
+        path: topics/10-tsconfig-and-compiler/04-module-target-and-lib
+        status: planned
+        readme: topics/10-tsconfig-and-compiler/04-module-target-and-lib/README.md
+        entry: topics/10-tsconfig-and-compiler/04-module-target-and-lib/index.ts
+        prerequisites:
+          - 01-getting-started/03-tsconfig-basics
+        docs_url: https://www.typescriptlang.org/tsconfig
+        main_idea: Explain the main output and environment-related compiler options.
+        summary: Cover only the high-value options beginners will actually see and change.
+      - order: 5
+        slug: 05-noemit-declaration-and-source-maps
+        title: noEmit, declaration, and Source Maps
+        path: topics/10-tsconfig-and-compiler/05-noemit-declaration-and-source-maps
+        status: planned
+        readme: topics/10-tsconfig-and-compiler/05-noemit-declaration-and-source-maps/README.md
+        entry: topics/10-tsconfig-and-compiler/05-noemit-declaration-and-source-maps/index.ts
+        prerequisites:
+          - 10-tsconfig-and-compiler/01-build-check-and-watch
+        docs_url: https://www.typescriptlang.org/tsconfig
+        main_idea: Distinguish checking-only projects, declaration output, and better debugging output.
+        summary: Give later agents a clean place for common build-output settings.
+
+  - order: 11
+    slug: 11-utility-types-and-everyday-patterns
+    title: Utility Types and Everyday Patterns
+    path: topics/11-utility-types-and-everyday-patterns
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/utility-types.html
+    summary: Collect the built-in utility types that show up often in real projects.
+    projects:
+      - order: 1
+        slug: 01-partial-required-readonly
+        title: Partial, Required, and Readonly
+        path: topics/11-utility-types-and-everyday-patterns/01-partial-required-readonly
+        status: planned
+        readme: topics/11-utility-types-and-everyday-patterns/01-partial-required-readonly/README.md
+        entry: topics/11-utility-types-and-everyday-patterns/01-partial-required-readonly/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/02-optional-and-readonly-properties
+          - 07-creating-types-from-types/04-mapped-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/utility-types.html
+        main_idea: Show how built-in utilities solve common object-shape transformations.
+        summary: Start with the most intuitive utilities that map directly to earlier lessons.
+      - order: 2
+        slug: 02-record-pick-and-omit
+        title: Record, Pick, and Omit
+        path: topics/11-utility-types-and-everyday-patterns/02-record-pick-and-omit
+        status: planned
+        readme: topics/11-utility-types-and-everyday-patterns/02-record-pick-and-omit/README.md
+        entry: topics/11-utility-types-and-everyday-patterns/02-record-pick-and-omit/index.ts
+        prerequisites:
+          - 04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/utility-types.html
+        main_idea: Reuse part of an object type or build a typed object map quickly.
+        summary: Cover the utility types most likely to appear in everyday app code.
+      - order: 3
+        slug: 03-exclude-extract-and-nonnullable
+        title: Exclude, Extract, and NonNullable
+        path: topics/11-utility-types-and-everyday-patterns/03-exclude-extract-and-nonnullable
+        status: planned
+        readme: topics/11-utility-types-and-everyday-patterns/03-exclude-extract-and-nonnullable/README.md
+        entry: topics/11-utility-types-and-everyday-patterns/03-exclude-extract-and-nonnullable/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/01-union-types
+          - 07-creating-types-from-types/05-conditional-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/utility-types.html
+        main_idea: Filter unions and remove nullish values with built-in helpers.
+        summary: Show how common transformations are already available without custom type logic.
+      - order: 4
+        slug: 04-parameters-returntype-and-awaited
+        title: Parameters, ReturnType, and Awaited
+        path: topics/11-utility-types-and-everyday-patterns/04-parameters-returntype-and-awaited
+        status: planned
+        readme: topics/11-utility-types-and-everyday-patterns/04-parameters-returntype-and-awaited/README.md
+        entry: topics/11-utility-types-and-everyday-patterns/04-parameters-returntype-and-awaited/index.ts
+        prerequisites:
+          - 07-creating-types-from-types/02-typeof-in-type-positions
+          - 07-creating-types-from-types/06-infer-in-conditional-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/utility-types.html
+        main_idea: Extract information from existing function and promise types.
+        summary: Connect built-in utilities to patterns learners now recognize from previous topics.
+
+  - order: 12
+    slug: 12-declaration-files-and-libraries
+    title: Declaration Files and Libraries
+    path: topics/12-declaration-files-and-libraries
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/declaration-files/introduction
+    summary: Teach how TypeScript describes library APIs and where .d.ts files fit.
+    projects:
+      - order: 1
+        slug: 01-using-existing-type-definitions
+        title: Using Existing Type Definitions
+        path: topics/12-declaration-files-and-libraries/01-using-existing-type-definitions
+        status: planned
+        readme: topics/12-declaration-files-and-libraries/01-using-existing-type-definitions/README.md
+        entry: topics/12-declaration-files-and-libraries/01-using-existing-type-definitions/index.ts
+        prerequisites:
+          - 09-modules-and-project-structure/01-import-and-export-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/declaration-files/introduction
+        main_idea: Explain that many library types already come from bundled or installed declarations.
+        summary: Start with using declarations before asking learners to write them.
+      - order: 2
+        slug: 02-what-is-a-dts-file
+        title: What Is a .d.ts File
+        path: topics/12-declaration-files-and-libraries/02-what-is-a-dts-file
+        status: planned
+        readme: topics/12-declaration-files-and-libraries/02-what-is-a-dts-file/README.md
+        entry: topics/12-declaration-files-and-libraries/02-what-is-a-dts-file/index.ts
+        prerequisites:
+          - 12-declaration-files-and-libraries/01-using-existing-type-definitions
+        docs_url: https://www.typescriptlang.org/docs/handbook/declaration-files/introduction
+        main_idea: Separate type declarations from runtime implementation code.
+        summary: Make the purpose of declaration files concrete with a small local example.
+      - order: 3
+        slug: 03-module-declarations
+        title: Module Declarations
+        path: topics/12-declaration-files-and-libraries/03-module-declarations
+        status: planned
+        readme: topics/12-declaration-files-and-libraries/03-module-declarations/README.md
+        entry: topics/12-declaration-files-and-libraries/03-module-declarations/index.ts
+        prerequisites:
+          - 12-declaration-files-and-libraries/02-what-is-a-dts-file
+          - 09-modules-and-project-structure/01-import-and-export-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/declaration-files/introduction
+        main_idea: Show how to declare the shape of a module API.
+        summary: Keep the scope small and module-focused instead of jumping into advanced patterns.
+      - order: 4
+        slug: 04-global-declarations-and-ambient-namespaces
+        title: Global Declarations and Ambient Namespaces
+        path: topics/12-declaration-files-and-libraries/04-global-declarations-and-ambient-namespaces
+        status: planned
+        readme: topics/12-declaration-files-and-libraries/04-global-declarations-and-ambient-namespaces/README.md
+        entry: topics/12-declaration-files-and-libraries/04-global-declarations-and-ambient-namespaces/index.ts
+        prerequisites:
+          - 12-declaration-files-and-libraries/02-what-is-a-dts-file
+        docs_url: https://www.typescriptlang.org/docs/handbook/namespaces.html
+        main_idea: Explain how older or global-style libraries are described.
+        summary: Cover this after module declarations so the contrast is easy to see.
+      - order: 5
+        slug: 05-publishing-types-overview
+        title: Publishing Types Overview
+        path: topics/12-declaration-files-and-libraries/05-publishing-types-overview
+        status: planned
+        readme: topics/12-declaration-files-and-libraries/05-publishing-types-overview/README.md
+        entry: topics/12-declaration-files-and-libraries/05-publishing-types-overview/index.ts
+        prerequisites:
+          - 12-declaration-files-and-libraries/03-module-declarations
+        docs_url: https://www.typescriptlang.org/docs/handbook/declaration-files/introduction
+        main_idea: Explain the high-level paths for shipping types with a package.
+        summary: Keep this as an overview so beginners understand the ecosystem without drowning in publishing details.
+
+  - order: 13
+    slug: 13-javascript-interop-with-jsdoc
+    title: JavaScript Interop with JSDoc
+    path: topics/13-javascript-interop-with-jsdoc
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
+    summary: Show how TypeScript can help in JavaScript files before a full TypeScript rewrite.
+    projects:
+      - order: 1
+        slug: 01-checking-javascript-files
+        title: Checking JavaScript Files
+        path: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files
+        status: planned
+        readme: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files/README.md
+        entry: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files/index.ts
+        prerequisites:
+          - 10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany
+        docs_url: https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
+        main_idea: Show that TypeScript can check plain JavaScript when configured to do so.
+        summary: Give learners a migration path for mixed JavaScript and TypeScript codebases.
+      - order: 2
+        slug: 02-jsdoc-type-annotations
+        title: JSDoc Type Annotations
+        path: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations
+        status: planned
+        readme: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations/README.md
+        entry: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations/index.ts
+        prerequisites:
+          - 13-javascript-interop-with-jsdoc/01-checking-javascript-files
+        docs_url: https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
+        main_idea: Add type information to JavaScript without converting the file to .ts.
+        summary: Teach the most useful JSDoc tags before advanced or rare ones.
+      - order: 3
+        slug: 03-importing-types-into-javascript
+        title: Importing Types into JavaScript
+        path: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript
+        status: planned
+        readme: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript/README.md
+        entry: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript/index.ts
+        prerequisites:
+          - 13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations
+          - 09-modules-and-project-structure/01-import-and-export-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
+        main_idea: Reuse types across JavaScript files with JSDoc import syntax.
+        summary: Finish the JSDoc track with a pattern that appears in gradual migrations.
+
+  - order: 14
+    slug: 14-special-and-reference-topics
+    title: Special and Reference Topics
+    path: topics/14-special-and-reference-topics
+    status: planned
+    docs_urls:
+      - https://www.typescriptlang.org/docs/handbook/enums.html
+      - https://www.typescriptlang.org/docs/handbook/type-compatibility
+      - https://www.typescriptlang.org/docs/handbook/namespaces.html
+    summary: Cover useful but later or more specialized topics after the main learning path.
+    projects:
+      - order: 1
+        slug: 01-enums
+        title: Enums
+        path: topics/14-special-and-reference-topics/01-enums
+        status: planned
+        readme: topics/14-special-and-reference-topics/01-enums/README.md
+        entry: topics/14-special-and-reference-topics/01-enums/index.ts
+        prerequisites:
+          - 05-unions-literals-and-narrowing/02-literal-types
+        docs_url: https://www.typescriptlang.org/docs/handbook/enums.html
+        main_idea: Show one of TypeScript's few runtime-only language extensions.
+        summary: Teach enums late so learners can compare them with literal unions first.
+      - order: 2
+        slug: 02-type-compatibility
+        title: Type Compatibility
+        path: topics/14-special-and-reference-topics/02-type-compatibility
+        status: planned
+        readme: topics/14-special-and-reference-topics/02-type-compatibility/README.md
+        entry: topics/14-special-and-reference-topics/02-type-compatibility/index.ts
+        prerequisites:
+          - 06-generics/03-generic-constraints
+          - 08-classes/05-extends-implements-and-abstract-classes
+        docs_url: https://www.typescriptlang.org/docs/handbook/type-compatibility
+        main_idea: Explain why some assignments are allowed even when types are not identical.
+        summary: Treat compatibility as a reference topic once the learner has enough examples to compare.
+      - order: 3
+        slug: 03-namespaces
+        title: Namespaces
+        path: topics/14-special-and-reference-topics/03-namespaces
+        status: planned
+        readme: topics/14-special-and-reference-topics/03-namespaces/README.md
+        entry: topics/14-special-and-reference-topics/03-namespaces/index.ts
+        prerequisites:
+          - 09-modules-and-project-structure/01-import-and-export-basics
+        docs_url: https://www.typescriptlang.org/docs/handbook/namespaces.html
+        main_idea: Show the older namespace pattern and when learners may still encounter it.
+        summary: Keep namespaces in a later topic because modules are the modern default.
