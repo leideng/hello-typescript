@@ -19,22 +19,100 @@ For each project:
 3. Run the project locally.
 4. Change a small part of the code and run it again.
 
-## Table of Contents
+## Topic Tree
 
-### 01 Getting Started
+The full topic layout is defined in `topics.yaml`.
+The directory tree below shows the current curriculum structure.
 
-- [01 Hello World](topics/01-getting-started/01-hello-world/README.md)
-  Learn how to run a tiny TypeScript program, declare a typed variable, and print output.
-
-### 02 Core Types
-
-- [01 Variables and Primitive Types](topics/02-core-types/01-variables-and-primitives/README.md)
-  Learn how `string`, `number`, and `boolean` work in simple typed variables.
-
-### 03 Functions
-
-- [01 Function Basics](topics/03-functions/01-function-basics/README.md)
-  Learn how to write functions with typed parameters and return values.
+```text
+topics
+├── 01-getting-started
+│   ├── 01-hello-world
+│   ├── 02-build-and-run-with-tsc
+│   └── 03-tsconfig-basics
+├── 02-core-types
+│   ├── 01-variables-and-primitives
+│   ├── 02-arrays
+│   ├── 03-basic-objects
+│   ├── 04-type-annotations-and-inference
+│   ├── 05-null-and-undefined
+│   └── 06-any-unknown-and-never
+├── 03-functions
+│   ├── 01-function-basics
+│   ├── 02-function-type-expressions
+│   ├── 03-optional-default-and-rest-parameters
+│   ├── 04-overloads
+│   └── 05-this-and-parameter-destructuring
+├── 04-objects-aliases-and-interfaces
+│   ├── 01-object-types
+│   ├── 02-optional-and-readonly-properties
+│   ├── 03-excess-property-checks
+│   ├── 04-type-aliases
+│   ├── 05-interfaces
+│   ├── 06-extending-types-and-intersections
+│   └── 07-index-signatures-and-generic-object-types
+├── 05-unions-literals-and-narrowing
+│   ├── 01-union-types
+│   ├── 02-literal-types
+│   ├── 03-narrowing-with-typeof-and-equality
+│   ├── 04-narrowing-with-in-and-instanceof
+│   ├── 05-truthiness-and-control-flow-analysis
+│   ├── 06-user-defined-type-guards
+│   └── 07-discriminated-unions-and-exhaustiveness
+├── 06-generics
+│   ├── 01-generic-functions
+│   ├── 02-generic-types-and-interfaces
+│   ├── 03-generic-constraints
+│   ├── 04-keyof-with-generics
+│   ├── 05-generic-classes
+│   └── 06-generic-parameter-defaults
+├── 07-creating-types-from-types
+│   ├── 01-keyof
+│   ├── 02-typeof-in-type-positions
+│   ├── 03-indexed-access-types
+│   ├── 04-mapped-types
+│   ├── 05-conditional-types
+│   ├── 06-infer-in-conditional-types
+│   └── 07-template-literal-types
+├── 08-classes
+│   ├── 01-class-fields-and-methods
+│   ├── 02-constructors-and-parameter-properties
+│   ├── 03-public-private-protected-and-readonly
+│   ├── 04-getters-setters-static-and-this
+│   ├── 05-extends-implements-and-abstract-classes
+│   └── 06-mixins
+├── 09-modules-and-project-structure
+│   ├── 01-import-and-export-basics
+│   ├── 02-type-only-imports-and-exports
+│   ├── 03-commonjs-and-esm
+│   ├── 04-module-resolution-basics
+│   └── 05-package-json-and-module-settings
+├── 10-tsconfig-and-compiler
+│   ├── 01-build-check-and-watch
+│   ├── 02-strict-mode-and-noimplicitany
+│   ├── 03-rootdir-outdir-include-and-exclude
+│   ├── 04-module-target-and-lib
+│   └── 05-noemit-declaration-and-source-maps
+├── 11-utility-types-and-everyday-patterns
+│   ├── 01-partial-required-readonly
+│   ├── 02-record-pick-and-omit
+│   ├── 03-exclude-extract-and-nonnullable
+│   └── 04-parameters-returntype-and-awaited
+├── 12-declaration-files-and-libraries
+│   ├── 01-using-existing-type-definitions
+│   ├── 02-what-is-a-dts-file
+│   ├── 03-module-declarations
+│   ├── 04-global-declarations-and-ambient-namespaces
+│   └── 05-publishing-types-overview
+├── 13-javascript-interop-with-jsdoc
+│   ├── 01-checking-javascript-files
+│   ├── 02-jsdoc-type-annotations
+│   └── 03-importing-types-into-javascript
+└── 14-special-and-reference-topics
+    ├── 01-enums
+    ├── 02-type-compatibility
+    └── 03-namespaces
+```
 
 ## Learning Order
 
