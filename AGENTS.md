@@ -53,6 +53,10 @@ topics/
 
 - Each project should focus on one main idea or one closely related pair of ideas.
 - Keep examples practical but very small.
+- Keep the main source file for each project as short as possible.
+- The preferred limit is 20 lines or fewer for the main source file.
+- If the lesson cannot be taught clearly within 20 lines, keep the main source file to 50 lines or fewer.
+- If 50 lines is still not enough, keep the main source file to 100 lines or fewer and trim anything that is not central to the lesson.
 - Prefer plain TypeScript and Node.js before introducing frameworks.
 - Prefer built-in platform features before adding external packages.
 - Do not introduce advanced patterns early just because they are considered idiomatic.
