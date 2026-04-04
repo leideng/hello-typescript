@@ -19,6 +19,8 @@ For each project:
 3. Run the project locally.
 4. Change a small part of the code and run it again.
 
+Each project `README.md` should explain the lesson in simple language, show how to run the example, and include a key code explanation section that walks through the important code in order. It should explain the teaching lines, not every single line.
+
 ## Topic Tree
 
 The full topic layout is defined in `topics.yaml`.
