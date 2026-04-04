@@ -12,6 +12,7 @@ This repository is a beginner-first TypeScript learning workspace.
 
 ## Repository Structure
 
+- Treat `topics.yaml` as the canonical curriculum guideline for topic order, project paths, status, and later automation.
 - Put each learning topic in its own folder under `topics/`.
 - Put each example project in a subfolder inside that topic.
 - Keep each project self-contained so it can be read and run on its own.
@@ -90,6 +91,7 @@ topics/
 ## Change Guidance
 
 - Do not replace simple examples with more advanced or more compact TypeScript unless the lesson requires it.
+- When adding or reorganizing topics or projects, follow `topics.yaml` as the source of truth and update it when the curriculum changes.
 - If you add a new topic, place it at the correct point in the learning sequence.
 - If you change code, update the matching documentation in the same project.
 - Prefer edits that make the repository easier to learn from, not just more feature-rich.
