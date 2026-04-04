@@ -21,7 +21,7 @@ topics:
     slug: 01-getting-started
     title: Getting Started
     path: topics/01-getting-started
-    status: partial
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/intro
     summary: Start with the smallest possible TypeScript workflow and build confidence fast.
@@ -41,7 +41,7 @@ topics:
         slug: 02-build-and-run-with-tsc
         title: Build and Run with tsc
         path: topics/01-getting-started/02-build-and-run-with-tsc
-        status: planned
+        status: ready
         readme: topics/01-getting-started/02-build-and-run-with-tsc/README.md
         entry: topics/01-getting-started/02-build-and-run-with-tsc/index.ts
         prerequisites:
@@ -53,7 +53,7 @@ topics:
         slug: 03-tsconfig-basics
         title: tsconfig Basics
         path: topics/01-getting-started/03-tsconfig-basics
-        status: planned
+        status: ready
         readme: topics/01-getting-started/03-tsconfig-basics/README.md
         entry: topics/01-getting-started/03-tsconfig-basics/index.ts
         prerequisites:
@@ -66,7 +66,7 @@ topics:
     slug: 02-core-types
     title: Core Types
     path: topics/02-core-types
-    status: partial
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
     summary: Cover the most common value types first so later lessons have a stable base.
@@ -87,7 +87,7 @@ topics:
         slug: 02-arrays
         title: Arrays
         path: topics/02-core-types/02-arrays
-        status: planned
+        status: ready
         readme: topics/02-core-types/02-arrays/README.md
         entry: topics/02-core-types/02-arrays/index.ts
         prerequisites:
@@ -99,7 +99,7 @@ topics:
         slug: 03-basic-objects
         title: Basic Objects
         path: topics/02-core-types/03-basic-objects
-        status: planned
+        status: ready
         readme: topics/02-core-types/03-basic-objects/README.md
         entry: topics/02-core-types/03-basic-objects/index.ts
         prerequisites:
@@ -111,7 +111,7 @@ topics:
         slug: 04-type-annotations-and-inference
         title: Type Annotations and Inference
         path: topics/02-core-types/04-type-annotations-and-inference
-        status: planned
+        status: ready
         readme: topics/02-core-types/04-type-annotations-and-inference/README.md
         entry: topics/02-core-types/04-type-annotations-and-inference/index.ts
         prerequisites:
@@ -123,7 +123,7 @@ topics:
         slug: 05-null-and-undefined
         title: null and undefined
         path: topics/02-core-types/05-null-and-undefined
-        status: planned
+        status: ready
         readme: topics/02-core-types/05-null-and-undefined/README.md
         entry: topics/02-core-types/05-null-and-undefined/index.ts
         prerequisites:
@@ -135,7 +135,7 @@ topics:
         slug: 06-any-unknown-and-never
         title: any, unknown, and never
         path: topics/02-core-types/06-any-unknown-and-never
-        status: planned
+        status: ready
         readme: topics/02-core-types/06-any-unknown-and-never/README.md
         entry: topics/02-core-types/06-any-unknown-and-never/index.ts
         prerequisites:
@@ -148,7 +148,7 @@ topics:
     slug: 03-functions
     title: Functions
     path: topics/03-functions
-    status: partial
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
       - https://www.typescriptlang.org/docs/handbook/2/functions.html
@@ -170,7 +170,7 @@ topics:
         slug: 02-function-type-expressions
         title: Function Type Expressions
         path: topics/03-functions/02-function-type-expressions
-        status: planned
+        status: ready
         readme: topics/03-functions/02-function-type-expressions/README.md
         entry: topics/03-functions/02-function-type-expressions/index.ts
         prerequisites:
@@ -182,7 +182,7 @@ topics:
         slug: 03-optional-default-and-rest-parameters
         title: Optional, Default, and Rest Parameters
         path: topics/03-functions/03-optional-default-and-rest-parameters
-        status: planned
+        status: ready
         readme: topics/03-functions/03-optional-default-and-rest-parameters/README.md
         entry: topics/03-functions/03-optional-default-and-rest-parameters/index.ts
         prerequisites:
@@ -194,7 +194,7 @@ topics:
         slug: 04-overloads
         title: Function Overloads
         path: topics/03-functions/04-overloads
-        status: planned
+        status: ready
         readme: topics/03-functions/04-overloads/README.md
         entry: topics/03-functions/04-overloads/index.ts
         prerequisites:
@@ -206,7 +206,7 @@ topics:
         slug: 05-this-and-parameter-destructuring
         title: this and Parameter Destructuring
         path: topics/03-functions/05-this-and-parameter-destructuring
-        status: planned
+        status: ready
         readme: topics/03-functions/05-this-and-parameter-destructuring/README.md
         entry: topics/03-functions/05-this-and-parameter-destructuring/index.ts
         prerequisites:
@@ -220,7 +220,7 @@ topics:
     slug: 04-objects-aliases-and-interfaces
     title: Objects, Aliases, and Interfaces
     path: topics/04-objects-aliases-and-interfaces
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/objects.html
       - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
@@ -230,7 +230,7 @@ topics:
         slug: 01-object-types
         title: Object Types
         path: topics/04-objects-aliases-and-interfaces/01-object-types
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/01-object-types/README.md
         entry: topics/04-objects-aliases-and-interfaces/01-object-types/index.ts
         prerequisites:
@@ -243,7 +243,7 @@ topics:
         slug: 02-optional-and-readonly-properties
         title: Optional and Readonly Properties
         path: topics/04-objects-aliases-and-interfaces/02-optional-and-readonly-properties
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/02-optional-and-readonly-properties/README.md
         entry: topics/04-objects-aliases-and-interfaces/02-optional-and-readonly-properties/index.ts
         prerequisites:
@@ -255,7 +255,7 @@ topics:
         slug: 03-excess-property-checks
         title: Excess Property Checks
         path: topics/04-objects-aliases-and-interfaces/03-excess-property-checks
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/03-excess-property-checks/README.md
         entry: topics/04-objects-aliases-and-interfaces/03-excess-property-checks/index.ts
         prerequisites:
@@ -267,7 +267,7 @@ topics:
         slug: 04-type-aliases
         title: Type Aliases
         path: topics/04-objects-aliases-and-interfaces/04-type-aliases
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/04-type-aliases/README.md
         entry: topics/04-objects-aliases-and-interfaces/04-type-aliases/index.ts
         prerequisites:
@@ -279,7 +279,7 @@ topics:
         slug: 05-interfaces
         title: Interfaces
         path: topics/04-objects-aliases-and-interfaces/05-interfaces
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/05-interfaces/README.md
         entry: topics/04-objects-aliases-and-interfaces/05-interfaces/index.ts
         prerequisites:
@@ -291,7 +291,7 @@ topics:
         slug: 06-extending-types-and-intersections
         title: Extending Types and Intersections
         path: topics/04-objects-aliases-and-interfaces/06-extending-types-and-intersections
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/06-extending-types-and-intersections/README.md
         entry: topics/04-objects-aliases-and-interfaces/06-extending-types-and-intersections/index.ts
         prerequisites:
@@ -303,7 +303,7 @@ topics:
         slug: 07-index-signatures-and-generic-object-types
         title: Index Signatures and Generic Object Types
         path: topics/04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types
-        status: planned
+        status: ready
         readme: topics/04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types/README.md
         entry: topics/04-objects-aliases-and-interfaces/07-index-signatures-and-generic-object-types/index.ts
         prerequisites:
@@ -317,7 +317,7 @@ topics:
     slug: 05-unions-literals-and-narrowing
     title: Unions, Literals, and Narrowing
     path: topics/05-unions-literals-and-narrowing
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/everyday-types.html
       - https://www.typescriptlang.org/docs/handbook/2/narrowing.html?s=09
@@ -327,7 +327,7 @@ topics:
         slug: 01-union-types
         title: Union Types
         path: topics/05-unions-literals-and-narrowing/01-union-types
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/01-union-types/README.md
         entry: topics/05-unions-literals-and-narrowing/01-union-types/index.ts
         prerequisites:
@@ -339,7 +339,7 @@ topics:
         slug: 02-literal-types
         title: Literal Types
         path: topics/05-unions-literals-and-narrowing/02-literal-types
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/02-literal-types/README.md
         entry: topics/05-unions-literals-and-narrowing/02-literal-types/index.ts
         prerequisites:
@@ -351,7 +351,7 @@ topics:
         slug: 03-narrowing-with-typeof-and-equality
         title: Narrowing with typeof and Equality
         path: topics/05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality/README.md
         entry: topics/05-unions-literals-and-narrowing/03-narrowing-with-typeof-and-equality/index.ts
         prerequisites:
@@ -363,7 +363,7 @@ topics:
         slug: 04-narrowing-with-in-and-instanceof
         title: Narrowing with in and instanceof
         path: topics/05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof/README.md
         entry: topics/05-unions-literals-and-narrowing/04-narrowing-with-in-and-instanceof/index.ts
         prerequisites:
@@ -375,7 +375,7 @@ topics:
         slug: 05-truthiness-and-control-flow-analysis
         title: Truthiness and Control Flow Analysis
         path: topics/05-unions-literals-and-narrowing/05-truthiness-and-control-flow-analysis
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/05-truthiness-and-control-flow-analysis/README.md
         entry: topics/05-unions-literals-and-narrowing/05-truthiness-and-control-flow-analysis/index.ts
         prerequisites:
@@ -387,7 +387,7 @@ topics:
         slug: 06-user-defined-type-guards
         title: User-Defined Type Guards
         path: topics/05-unions-literals-and-narrowing/06-user-defined-type-guards
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/06-user-defined-type-guards/README.md
         entry: topics/05-unions-literals-and-narrowing/06-user-defined-type-guards/index.ts
         prerequisites:
@@ -399,7 +399,7 @@ topics:
         slug: 07-discriminated-unions-and-exhaustiveness
         title: Discriminated Unions and Exhaustiveness
         path: topics/05-unions-literals-and-narrowing/07-discriminated-unions-and-exhaustiveness
-        status: planned
+        status: ready
         readme: topics/05-unions-literals-and-narrowing/07-discriminated-unions-and-exhaustiveness/README.md
         entry: topics/05-unions-literals-and-narrowing/07-discriminated-unions-and-exhaustiveness/index.ts
         prerequisites:
@@ -413,7 +413,7 @@ topics:
     slug: 06-generics
     title: Generics
     path: topics/06-generics
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/generics
     summary: Show how to write reusable code without giving up type safety.
@@ -422,7 +422,7 @@ topics:
         slug: 01-generic-functions
         title: Generic Functions
         path: topics/06-generics/01-generic-functions
-        status: planned
+        status: ready
         readme: topics/06-generics/01-generic-functions/README.md
         entry: topics/06-generics/01-generic-functions/index.ts
         prerequisites:
@@ -434,7 +434,7 @@ topics:
         slug: 02-generic-types-and-interfaces
         title: Generic Types and Interfaces
         path: topics/06-generics/02-generic-types-and-interfaces
-        status: planned
+        status: ready
         readme: topics/06-generics/02-generic-types-and-interfaces/README.md
         entry: topics/06-generics/02-generic-types-and-interfaces/index.ts
         prerequisites:
@@ -447,7 +447,7 @@ topics:
         slug: 03-generic-constraints
         title: Generic Constraints
         path: topics/06-generics/03-generic-constraints
-        status: planned
+        status: ready
         readme: topics/06-generics/03-generic-constraints/README.md
         entry: topics/06-generics/03-generic-constraints/index.ts
         prerequisites:
@@ -459,7 +459,7 @@ topics:
         slug: 04-keyof-with-generics
         title: keyof with Generics
         path: topics/06-generics/04-keyof-with-generics
-        status: planned
+        status: ready
         readme: topics/06-generics/04-keyof-with-generics/README.md
         entry: topics/06-generics/04-keyof-with-generics/index.ts
         prerequisites:
@@ -471,7 +471,7 @@ topics:
         slug: 05-generic-classes
         title: Generic Classes
         path: topics/06-generics/05-generic-classes
-        status: planned
+        status: ready
         readme: topics/06-generics/05-generic-classes/README.md
         entry: topics/06-generics/05-generic-classes/index.ts
         prerequisites:
@@ -483,7 +483,7 @@ topics:
         slug: 06-generic-parameter-defaults
         title: Generic Parameter Defaults
         path: topics/06-generics/06-generic-parameter-defaults
-        status: planned
+        status: ready
         readme: topics/06-generics/06-generic-parameter-defaults/README.md
         entry: topics/06-generics/06-generic-parameter-defaults/index.ts
         prerequisites:
@@ -496,7 +496,7 @@ topics:
     slug: 07-creating-types-from-types
     title: Creating Types from Types
     path: topics/07-creating-types-from-types
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/keyof-types.html
       - https://www.typescriptlang.org/docs/handbook/2/typeof-types
@@ -510,7 +510,7 @@ topics:
         slug: 01-keyof
         title: keyof
         path: topics/07-creating-types-from-types/01-keyof
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/01-keyof/README.md
         entry: topics/07-creating-types-from-types/01-keyof/index.ts
         prerequisites:
@@ -522,7 +522,7 @@ topics:
         slug: 02-typeof-in-type-positions
         title: typeof in Type Positions
         path: topics/07-creating-types-from-types/02-typeof-in-type-positions
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/02-typeof-in-type-positions/README.md
         entry: topics/07-creating-types-from-types/02-typeof-in-type-positions/index.ts
         prerequisites:
@@ -534,7 +534,7 @@ topics:
         slug: 03-indexed-access-types
         title: Indexed Access Types
         path: topics/07-creating-types-from-types/03-indexed-access-types
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/03-indexed-access-types/README.md
         entry: topics/07-creating-types-from-types/03-indexed-access-types/index.ts
         prerequisites:
@@ -546,7 +546,7 @@ topics:
         slug: 04-mapped-types
         title: Mapped Types
         path: topics/07-creating-types-from-types/04-mapped-types
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/04-mapped-types/README.md
         entry: topics/07-creating-types-from-types/04-mapped-types/index.ts
         prerequisites:
@@ -559,7 +559,7 @@ topics:
         slug: 05-conditional-types
         title: Conditional Types
         path: topics/07-creating-types-from-types/05-conditional-types
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/05-conditional-types/README.md
         entry: topics/07-creating-types-from-types/05-conditional-types/index.ts
         prerequisites:
@@ -571,7 +571,7 @@ topics:
         slug: 06-infer-in-conditional-types
         title: infer in Conditional Types
         path: topics/07-creating-types-from-types/06-infer-in-conditional-types
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/06-infer-in-conditional-types/README.md
         entry: topics/07-creating-types-from-types/06-infer-in-conditional-types/index.ts
         prerequisites:
@@ -583,7 +583,7 @@ topics:
         slug: 07-template-literal-types
         title: Template Literal Types
         path: topics/07-creating-types-from-types/07-template-literal-types
-        status: planned
+        status: ready
         readme: topics/07-creating-types-from-types/07-template-literal-types/README.md
         entry: topics/07-creating-types-from-types/07-template-literal-types/index.ts
         prerequisites:
@@ -597,7 +597,7 @@ topics:
     slug: 08-classes
     title: Classes
     path: topics/08-classes
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/classes
       - https://www.typescriptlang.org/docs/handbook/mixins.html
@@ -607,7 +607,7 @@ topics:
         slug: 01-class-fields-and-methods
         title: Class Fields and Methods
         path: topics/08-classes/01-class-fields-and-methods
-        status: planned
+        status: ready
         readme: topics/08-classes/01-class-fields-and-methods/README.md
         entry: topics/08-classes/01-class-fields-and-methods/index.ts
         prerequisites:
@@ -620,7 +620,7 @@ topics:
         slug: 02-constructors-and-parameter-properties
         title: Constructors and Parameter Properties
         path: topics/08-classes/02-constructors-and-parameter-properties
-        status: planned
+        status: ready
         readme: topics/08-classes/02-constructors-and-parameter-properties/README.md
         entry: topics/08-classes/02-constructors-and-parameter-properties/index.ts
         prerequisites:
@@ -632,7 +632,7 @@ topics:
         slug: 03-public-private-protected-and-readonly
         title: Public, Private, Protected, and Readonly
         path: topics/08-classes/03-public-private-protected-and-readonly
-        status: planned
+        status: ready
         readme: topics/08-classes/03-public-private-protected-and-readonly/README.md
         entry: topics/08-classes/03-public-private-protected-and-readonly/index.ts
         prerequisites:
@@ -644,7 +644,7 @@ topics:
         slug: 04-getters-setters-static-and-this
         title: Getters, Setters, static, and this
         path: topics/08-classes/04-getters-setters-static-and-this
-        status: planned
+        status: ready
         readme: topics/08-classes/04-getters-setters-static-and-this/README.md
         entry: topics/08-classes/04-getters-setters-static-and-this/index.ts
         prerequisites:
@@ -656,7 +656,7 @@ topics:
         slug: 05-extends-implements-and-abstract-classes
         title: extends, implements, and abstract Classes
         path: topics/08-classes/05-extends-implements-and-abstract-classes
-        status: planned
+        status: ready
         readme: topics/08-classes/05-extends-implements-and-abstract-classes/README.md
         entry: topics/08-classes/05-extends-implements-and-abstract-classes/index.ts
         prerequisites:
@@ -669,7 +669,7 @@ topics:
         slug: 06-mixins
         title: Mixins
         path: topics/08-classes/06-mixins
-        status: planned
+        status: ready
         readme: topics/08-classes/06-mixins/README.md
         entry: topics/08-classes/06-mixins/index.ts
         prerequisites:
@@ -683,7 +683,7 @@ topics:
     slug: 09-modules-and-project-structure
     title: Modules and Project Structure
     path: topics/09-modules-and-project-structure
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/2/modules.html
       - https://www.typescriptlang.org/docs/handbook/modules/reference
@@ -693,7 +693,7 @@ topics:
         slug: 01-import-and-export-basics
         title: Import and Export Basics
         path: topics/09-modules-and-project-structure/01-import-and-export-basics
-        status: planned
+        status: ready
         readme: topics/09-modules-and-project-structure/01-import-and-export-basics/README.md
         entry: topics/09-modules-and-project-structure/01-import-and-export-basics/index.ts
         prerequisites:
@@ -705,7 +705,7 @@ topics:
         slug: 02-type-only-imports-and-exports
         title: Type-Only Imports and Exports
         path: topics/09-modules-and-project-structure/02-type-only-imports-and-exports
-        status: planned
+        status: ready
         readme: topics/09-modules-and-project-structure/02-type-only-imports-and-exports/README.md
         entry: topics/09-modules-and-project-structure/02-type-only-imports-and-exports/index.ts
         prerequisites:
@@ -717,7 +717,7 @@ topics:
         slug: 03-commonjs-and-esm
         title: CommonJS and ESM
         path: topics/09-modules-and-project-structure/03-commonjs-and-esm
-        status: planned
+        status: ready
         readme: topics/09-modules-and-project-structure/03-commonjs-and-esm/README.md
         entry: topics/09-modules-and-project-structure/03-commonjs-and-esm/index.ts
         prerequisites:
@@ -729,7 +729,7 @@ topics:
         slug: 04-module-resolution-basics
         title: Module Resolution Basics
         path: topics/09-modules-and-project-structure/04-module-resolution-basics
-        status: planned
+        status: ready
         readme: topics/09-modules-and-project-structure/04-module-resolution-basics/README.md
         entry: topics/09-modules-and-project-structure/04-module-resolution-basics/index.ts
         prerequisites:
@@ -741,7 +741,7 @@ topics:
         slug: 05-package-json-and-module-settings
         title: package.json and Module Settings
         path: topics/09-modules-and-project-structure/05-package-json-and-module-settings
-        status: planned
+        status: ready
         readme: topics/09-modules-and-project-structure/05-package-json-and-module-settings/README.md
         entry: topics/09-modules-and-project-structure/05-package-json-and-module-settings/index.ts
         prerequisites:
@@ -755,7 +755,7 @@ topics:
     slug: 10-tsconfig-and-compiler
     title: tsconfig and Compiler Workflow
     path: topics/10-tsconfig-and-compiler
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/tsconfig
     summary: Organize the main compiler settings beginners should understand.
@@ -764,7 +764,7 @@ topics:
         slug: 01-build-check-and-watch
         title: Build, Check, and Watch
         path: topics/10-tsconfig-and-compiler/01-build-check-and-watch
-        status: planned
+        status: ready
         readme: topics/10-tsconfig-and-compiler/01-build-check-and-watch/README.md
         entry: topics/10-tsconfig-and-compiler/01-build-check-and-watch/index.ts
         prerequisites:
@@ -776,7 +776,7 @@ topics:
         slug: 02-strict-mode-and-noimplicitany
         title: strict Mode and noImplicitAny
         path: topics/10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany
-        status: planned
+        status: ready
         readme: topics/10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany/README.md
         entry: topics/10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany/index.ts
         prerequisites:
@@ -788,7 +788,7 @@ topics:
         slug: 03-rootdir-outdir-include-and-exclude
         title: rootDir, outDir, include, and exclude
         path: topics/10-tsconfig-and-compiler/03-rootdir-outdir-include-and-exclude
-        status: planned
+        status: ready
         readme: topics/10-tsconfig-and-compiler/03-rootdir-outdir-include-and-exclude/README.md
         entry: topics/10-tsconfig-and-compiler/03-rootdir-outdir-include-and-exclude/index.ts
         prerequisites:
@@ -800,7 +800,7 @@ topics:
         slug: 04-module-target-and-lib
         title: module, target, and lib
         path: topics/10-tsconfig-and-compiler/04-module-target-and-lib
-        status: planned
+        status: ready
         readme: topics/10-tsconfig-and-compiler/04-module-target-and-lib/README.md
         entry: topics/10-tsconfig-and-compiler/04-module-target-and-lib/index.ts
         prerequisites:
@@ -812,7 +812,7 @@ topics:
         slug: 05-noemit-declaration-and-source-maps
         title: noEmit, declaration, and Source Maps
         path: topics/10-tsconfig-and-compiler/05-noemit-declaration-and-source-maps
-        status: planned
+        status: ready
         readme: topics/10-tsconfig-and-compiler/05-noemit-declaration-and-source-maps/README.md
         entry: topics/10-tsconfig-and-compiler/05-noemit-declaration-and-source-maps/index.ts
         prerequisites:
@@ -825,7 +825,7 @@ topics:
     slug: 11-utility-types-and-everyday-patterns
     title: Utility Types and Everyday Patterns
     path: topics/11-utility-types-and-everyday-patterns
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/utility-types.html
     summary: Collect the built-in utility types that show up often in real projects.
@@ -834,7 +834,7 @@ topics:
         slug: 01-partial-required-readonly
         title: Partial, Required, and Readonly
         path: topics/11-utility-types-and-everyday-patterns/01-partial-required-readonly
-        status: planned
+        status: ready
         readme: topics/11-utility-types-and-everyday-patterns/01-partial-required-readonly/README.md
         entry: topics/11-utility-types-and-everyday-patterns/01-partial-required-readonly/index.ts
         prerequisites:
@@ -847,7 +847,7 @@ topics:
         slug: 02-record-pick-and-omit
         title: Record, Pick, and Omit
         path: topics/11-utility-types-and-everyday-patterns/02-record-pick-and-omit
-        status: planned
+        status: ready
         readme: topics/11-utility-types-and-everyday-patterns/02-record-pick-and-omit/README.md
         entry: topics/11-utility-types-and-everyday-patterns/02-record-pick-and-omit/index.ts
         prerequisites:
@@ -859,7 +859,7 @@ topics:
         slug: 03-exclude-extract-and-nonnullable
         title: Exclude, Extract, and NonNullable
         path: topics/11-utility-types-and-everyday-patterns/03-exclude-extract-and-nonnullable
-        status: planned
+        status: ready
         readme: topics/11-utility-types-and-everyday-patterns/03-exclude-extract-and-nonnullable/README.md
         entry: topics/11-utility-types-and-everyday-patterns/03-exclude-extract-and-nonnullable/index.ts
         prerequisites:
@@ -872,7 +872,7 @@ topics:
         slug: 04-parameters-returntype-and-awaited
         title: Parameters, ReturnType, and Awaited
         path: topics/11-utility-types-and-everyday-patterns/04-parameters-returntype-and-awaited
-        status: planned
+        status: ready
         readme: topics/11-utility-types-and-everyday-patterns/04-parameters-returntype-and-awaited/README.md
         entry: topics/11-utility-types-and-everyday-patterns/04-parameters-returntype-and-awaited/index.ts
         prerequisites:
@@ -886,7 +886,7 @@ topics:
     slug: 12-declaration-files-and-libraries
     title: Declaration Files and Libraries
     path: topics/12-declaration-files-and-libraries
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/declaration-files/introduction
     summary: Teach how TypeScript describes library APIs and where .d.ts files fit.
@@ -895,7 +895,7 @@ topics:
         slug: 01-using-existing-type-definitions
         title: Using Existing Type Definitions
         path: topics/12-declaration-files-and-libraries/01-using-existing-type-definitions
-        status: planned
+        status: ready
         readme: topics/12-declaration-files-and-libraries/01-using-existing-type-definitions/README.md
         entry: topics/12-declaration-files-and-libraries/01-using-existing-type-definitions/index.ts
         prerequisites:
@@ -907,7 +907,7 @@ topics:
         slug: 02-what-is-a-dts-file
         title: What Is a .d.ts File
         path: topics/12-declaration-files-and-libraries/02-what-is-a-dts-file
-        status: planned
+        status: ready
         readme: topics/12-declaration-files-and-libraries/02-what-is-a-dts-file/README.md
         entry: topics/12-declaration-files-and-libraries/02-what-is-a-dts-file/index.ts
         prerequisites:
@@ -919,7 +919,7 @@ topics:
         slug: 03-module-declarations
         title: Module Declarations
         path: topics/12-declaration-files-and-libraries/03-module-declarations
-        status: planned
+        status: ready
         readme: topics/12-declaration-files-and-libraries/03-module-declarations/README.md
         entry: topics/12-declaration-files-and-libraries/03-module-declarations/index.ts
         prerequisites:
@@ -932,7 +932,7 @@ topics:
         slug: 04-global-declarations-and-ambient-namespaces
         title: Global Declarations and Ambient Namespaces
         path: topics/12-declaration-files-and-libraries/04-global-declarations-and-ambient-namespaces
-        status: planned
+        status: ready
         readme: topics/12-declaration-files-and-libraries/04-global-declarations-and-ambient-namespaces/README.md
         entry: topics/12-declaration-files-and-libraries/04-global-declarations-and-ambient-namespaces/index.ts
         prerequisites:
@@ -944,7 +944,7 @@ topics:
         slug: 05-publishing-types-overview
         title: Publishing Types Overview
         path: topics/12-declaration-files-and-libraries/05-publishing-types-overview
-        status: planned
+        status: ready
         readme: topics/12-declaration-files-and-libraries/05-publishing-types-overview/README.md
         entry: topics/12-declaration-files-and-libraries/05-publishing-types-overview/index.ts
         prerequisites:
@@ -957,7 +957,7 @@ topics:
     slug: 13-javascript-interop-with-jsdoc
     title: JavaScript Interop with JSDoc
     path: topics/13-javascript-interop-with-jsdoc
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
     summary: Show how TypeScript can help in JavaScript files before a full TypeScript rewrite.
@@ -966,9 +966,9 @@ topics:
         slug: 01-checking-javascript-files
         title: Checking JavaScript Files
         path: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files
-        status: planned
+        status: ready
         readme: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files/README.md
-        entry: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files/index.ts
+        entry: topics/13-javascript-interop-with-jsdoc/01-checking-javascript-files/index.js
         prerequisites:
           - 10-tsconfig-and-compiler/02-strict-mode-and-noimplicitany
         docs_url: https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
@@ -978,9 +978,9 @@ topics:
         slug: 02-jsdoc-type-annotations
         title: JSDoc Type Annotations
         path: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations
-        status: planned
+        status: ready
         readme: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations/README.md
-        entry: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations/index.ts
+        entry: topics/13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations/index.js
         prerequisites:
           - 13-javascript-interop-with-jsdoc/01-checking-javascript-files
         docs_url: https://www.typescriptlang.org/docs/handbook/jsdoc-supported-types.html
@@ -990,9 +990,9 @@ topics:
         slug: 03-importing-types-into-javascript
         title: Importing Types into JavaScript
         path: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript
-        status: planned
+        status: ready
         readme: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript/README.md
-        entry: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript/index.ts
+        entry: topics/13-javascript-interop-with-jsdoc/03-importing-types-into-javascript/index.js
         prerequisites:
           - 13-javascript-interop-with-jsdoc/02-jsdoc-type-annotations
           - 09-modules-and-project-structure/01-import-and-export-basics
@@ -1004,7 +1004,7 @@ topics:
     slug: 14-special-and-reference-topics
     title: Special and Reference Topics
     path: topics/14-special-and-reference-topics
-    status: planned
+    status: ready
     docs_urls:
       - https://www.typescriptlang.org/docs/handbook/enums.html
       - https://www.typescriptlang.org/docs/handbook/type-compatibility
@@ -1015,7 +1015,7 @@ topics:
         slug: 01-enums
         title: Enums
         path: topics/14-special-and-reference-topics/01-enums
-        status: planned
+        status: ready
         readme: topics/14-special-and-reference-topics/01-enums/README.md
         entry: topics/14-special-and-reference-topics/01-enums/index.ts
         prerequisites:
@@ -1027,7 +1027,7 @@ topics:
         slug: 02-type-compatibility
         title: Type Compatibility
         path: topics/14-special-and-reference-topics/02-type-compatibility
-        status: planned
+        status: ready
         readme: topics/14-special-and-reference-topics/02-type-compatibility/README.md
         entry: topics/14-special-and-reference-topics/02-type-compatibility/index.ts
         prerequisites:
@@ -1040,7 +1040,7 @@ topics:
         slug: 03-namespaces
         title: Namespaces
         path: topics/14-special-and-reference-topics/03-namespaces
-        status: planned
+        status: ready
         readme: topics/14-special-and-reference-topics/03-namespaces/README.md
         entry: topics/14-special-and-reference-topics/03-namespaces/index.ts
         prerequisites:
